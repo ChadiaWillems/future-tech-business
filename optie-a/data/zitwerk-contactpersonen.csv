@@ -1,0 +1,65 @@
+id,bedrijf_id,voornaam,familienaam,functie,email,telefoon,toestemming_mailing
+1,1,Lotte,Bogaert,Aankoper,lotte.bogaert@delta.example,0472 87 56 70,ja
+2,2,Jelle,Wauters,Aankoper,jelle.wauters@brasserie.example,0470 28 23 53,
+3,3,Koen,Janssens,Dienst infrastructuur,koen.janssens@gemeente.example,0472 28 98 79,ja
+4,3,Tim,Peeters,Aankoper,tim.peeters@gemeente.example,0475 56 31 55,nee
+5,3,Hanne,Hermans,Facility manager,hanne.hermans@gemeente.example,0471 61 39 35,ja
+6,4,Yves,Janssens,Aankoper,yves.janssens@vrije.example,0473 43 34 98,ja
+7,4,Yves,Wauters,Zaakvoerder,yves.wauters@vrije.example,0472 20 38 23,nee
+8,4,Jelle,Lambrecht,Schooldirecteur,jelle.lambrecht@vrije.example,0475 88 10 71,
+9,5,Pieter,Bogaert,Facility manager,pieter.bogaert@architecten.example,0473 32 65 91,
+10,6,Femke,Wauters,Office manager,femke.wauters@tandartsenpraktijk.example,0476 30 31 26,ja
+11,7,Amina,Mertens,Partner,amina.mertens@vanhoutte.example,0473 94 54 29,ja
+12,7,An,Janssens,Office manager,,0475 27 65 34,nee
+13,8,Nora,Lambrecht,Facility manager,nora.lambrecht@technova.example,0475 51 43 79,ja
+14,9,Marc,Desmet,Partner,marc.desmet@campus.example,0475 63 74 26,ja
+15,9,An,Janssens,HR-verantwoordelijke,an.janssens@campus.example,0475 10 29 32,nee
+16,10,Pieter,De Backer,Dienst infrastructuur,pieter.debacker@brouwerij.example,0475 81 71 23,ja
+17,10,Marc,Hermans,Directeur,marc.hermans@brouwerij.example,0470 74 67 81,ja
+18,10,Sarah,Wauters,Dienst infrastructuur,sarah.wauters@brouwerij.example,0475 75 35 98,
+19,11,Jelle,Hermans,Aankoper,jelle.hermans@kantoorinrichters.example,0475 35 67 27,ja
+20,11,Pieter,Bogaert,Office manager,pieter.bogaert@kantoorinrichters.example,0476 40 64 19,nee
+21,11,Tim,Claeys,HR-verantwoordelijke,tim.claeys@kantoorinrichters.example,0476 92 94 56,nee
+22,12,An,Wauters,Office manager,an.wauters@ocmw.example,0473 72 30 95,nee
+23,12,Koen,Martens,Preventieadviseur,koen.martens@ocmw.example,0472 63 35 55,
+24,13,Yves,Janssens,Schooldirecteur,yves.janssens@bouwgroep.example,0473 12 59 52,ja
+25,14,Sarah,Claeys,Facility manager,sarah.claeys@studio.example,0470 20 43 44,ja
+26,14,Koen,Dupont,Preventieadviseur,koen.dupont@studio.example,0476 43 61 29,ja
+27,15,Hanne,Peeters,HR-verantwoordelijke,hanne.peeters@notariaat.example,0473 19 44 12,ja
+28,15,Nora,Peeters,Facility manager,nora.peeters@notariaat.example,0470 43 25 68,ja
+29,15,Hanne,Martens,Aankoper,hanne.martens@notariaat.example,0475 26 15 77,nee
+30,16,Koen,Dupont,Facility manager,,0472 90 49 77,nee
+31,17,Amina,Vandenberghe,Directeur,amina.vandenberghe@ergocoach.example,0472 14 11 12,ja
+32,17,Lotte,Laurent,Schooldirecteur,lotte.laurent@ergocoach.example,0470 94 93 65,ja
+33,18,Tim,Lambrecht,Zaakvoerder,tim.lambrecht@provinciaal.example,0471 91 27 61,
+34,18,Marc,Mertens,Aankoper,,0473 30 17 20,ja
+35,18,Tim,Hermans,Directeur,tim.hermans@provinciaal.example,0473 33 30 44,ja
+36,19,Nora,Desmet,Dienst infrastructuur,nora.desmet@logistiek.example,0472 41 14 49,nee
+37,20,Koen,Janssens,Office manager,koen.janssens@marketingbureau.example,0473 45 74 93,nee
+38,20,Dirk,Janssens,Office manager,,0471 61 85 15,ja
+39,21,Tim,Verstraete,Office manager,tim.verstraete@verzekeringen.example,0475 77 29 94,ja
+40,22,Hanne,Laurent,Partner,hanne.laurent@ziekenhuis.example,0476 28 15 75,ja
+41,22,An,Janssens,Partner,an.janssens@ziekenhuis.example,0476 97 98 92,nee
+42,22,Sarah,Janssens,Zaakvoerder,,0470 58 67 81,ja
+43,23,Dirk,Laurent,Schooldirecteur,dirk.laurent@interieurarchitect.example,0470 74 78 21,ja
+44,24,Jelle,Dupont,Aankoper,jelle.dupont@callcenter.example,0471 36 39 93,ja
+45,25,Femke,Peeters,Aankoper,femke.peeters@energiecoop.example,0470 88 90 92,nee
+46,25,Sarah,Mertens,Aankoper,sarah.mertens@energiecoop.example,0475 82 27 11,ja
+47,25,Marc,Laurent,Office manager,marc.laurent@energiecoop.example,0476 37 96 72,
+48,26,Amina,Wauters,Office manager,amina.wauters@makelaarskantoor.example,0475 35 49 20,ja
+49,26,Els,Verstraete,Dienst infrastructuur,els.verstraete@makelaarskantoor.example,0473 44 59 36,nee
+50,27,Sarah,Mertens,Aankoper,sarah.mertens@hogeschool.example,0472 26 87 90,ja
+51,28,Pieter,Desmet,Schooldirecteur,pieter.desmet@ingenieursbureau.example,0473 13 30 10,ja
+52,28,Amina,Bogaert,HR-verantwoordelijke,amina.bogaert@ingenieursbureau.example,0473 54 58 50,ja
+53,29,Els,Coppens,Preventieadviseur,els.coppens@stad.example,0470 35 11 47,
+54,29,Yves,Peeters,Partner,yves.peeters@stad.example,0470 56 64 45,ja
+55,30,Pieter,De Backer,Aankoper,pieter.debacker@coworking.example,0476 29 41 44,ja
+56,30,Hanne,Lambrecht,Preventieadviseur,hanne.lambrecht@coworking.example,0470 90 61 80,ja
+57,31,Sarah,De Backer,Preventieadviseur,sarah.debacker@delta.example,0473 88 27 92,
+58,31,Jelle,De Backer,Dienst infrastructuur,jelle.debacker@delta.example,0471 31 70 63,
+59,32,Tim,Dupont,Aankoper,tim.dupont@dewaele.example,0473 93 40 48,ja
+60,32,Femke,Claeys,HR-verantwoordelijke,femke.claeys@dewaele.example,0470 36 74 73,ja
+61,33,Amina,Coppens,Schooldirecteur,amina.coppens@technova.example,0473 27 80 34,nee
+62,33,Sarah,Vandenberghe,Office manager,sarah.vandenberghe@technova.example,0472 40 57 43,ja
+63,34,Els,Martens,Dienst infrastructuur,els.martens@zh.example,0471 58 44 53,ja
+64,34,Jelle,Dupont,Zaakvoerder,jelle.dupont@zh.example,0471 97 74 77,nee

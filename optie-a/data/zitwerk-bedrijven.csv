@@ -1,0 +1,35 @@
+id,naam,type,sector,gemeente,btw_nummer,account_manager,bron,aangemaakt_op
+1,Delta Logistiek NV,Grote onderneming,Transport,Oostende,BE0554.504.766,Jonas Peeters,website,2025-01-03
+2,Brasserie Het Anker BV,Kmo,Horeca,Gent,BE0774.696.159,Kevin Jacobs,beurs,2019-06-03
+3,Gemeente Zuidlede,Overheid,Overheid,Gent,BE0844.528.171,Lien Claes,website,2025-03-07
+4,Vrije Basisschool De Regenboog,School,Onderwijs,Ieper,BE0460.946.679,Jonas Peeters,beurs,2025-07-15
+5,Architecten Dewaele & Co,Architect,Architectuur,Kortrijk,BE0990.699.506,Jonas Peeters,beurs,2019-07-10
+6,Tandartsenpraktijk Smile+,Kmo,Gezondheid,Antwerpen,BE0536.396.529,Lien Claes,telefoon,2020-04-27
+7,Vanhoutte Accountants,Kmo,Financiele diensten,Mechelen,BE0715.673.935,Ines Willems,beurs,2020-02-27
+8,Technova Software BV,Kmo,IT,Mechelen,BE0984.754.292,Bart Wouters,website,2025-02-21
+9,Campus Scheldepoort,School,Onderwijs,Aalst,BE0464.677.161,Kevin Jacobs,beurs,2024-07-26
+10,Brouwerij Westhoek NV,Grote onderneming,Industrie,Hasselt,BE0944.537.895,Bart Wouters,showroom,2025-07-26
+11,Kantoorinrichters Interplan,Doorverwijzer,Inrichting,Leuven,BE0770.406.354,Lien Claes,bestaande klant,2021-09-26
+12,OCMW Noordveld,Overheid,Overheid,Gent,BE0988.407.637,Sofie Maes,doorverwijzer,2024-01-13
+13,Bouwgroep Maes NV,Grote onderneming,Bouw,Waregem,BE0474.220.624,Sofie Maes,beurs,2022-11-02
+14,Studio Lumen BV,Kmo,Creatief,Brugge,BE0900.531.140,Ines Willems,website,2025-04-04
+15,Notariaat Van Acker,Kmo,Juridisch,Mechelen,BE0721.448.811,Bart Wouters,telefoon,2024-07-27
+16,Fysiopraktijk Beweeg,Kmo,Gezondheid,Mechelen,BE0867.170.960,Jonas Peeters,doorverwijzer,2024-04-25
+17,ErgoCoach Vlaanderen VZW,Kmo,Welzijn,Aalst,BE0466.162.848,Ines Willems,doorverwijzer,2025-06-25
+18,Provinciaal Instituut Mercator,School,Onderwijs,Hasselt,BE0856.391.833,Sofie Maes,bestaande klant,2022-11-22
+19,Logistiek Park Waas NV,Grote onderneming,Transport,Kortrijk,BE0872.463.272,Kevin Jacobs,website,2024-07-15
+20,Marketingbureau Pixelhaven,Kmo,Marketing,Kortrijk,BE0623.886.394,Lien Claes,bestaande klant,2021-10-11
+21,Verzekeringen Goossens,Kmo,Verzekeringen,Ieper,BE0800.992.608,Jonas Peeters,beurs,2024-01-14
+22,Ziekenhuis Sint-Elooi,Grote onderneming,Gezondheid,Ieper,BE0962.384.240,Sofie Maes,telefoon,2022-02-14
+23,Interieurarchitect Van den Berghe,Architect,Architectuur,Aalst,BE0825.467.799,Sofie Maes,beurs,2020-09-10
+24,Callcenter Contactpunt BV,Grote onderneming,Dienstverlening,Gent,BE0580.254.337,Ines Willems,beurs,2019-02-19
+25,Energiecoop Zonnestraal,Kmo,Energie,Leuven,BE0586.369.388,Jonas Peeters,beurs,2023-09-13
+26,Makelaarskantoor Huisvest,Kmo,Vastgoed,Antwerpen,BE0778.724.679,Bart Wouters,beurs,2024-10-12
+27,Hogeschool Noordzee,School,Onderwijs,Mechelen,BE0455.567.991,Ines Willems,telefoon,2023-05-27
+28,Ingenieursbureau Techniplan,Kmo,Engineering,Ieper,BE0808.503.206,Sofie Maes,bestaande klant,2023-06-29
+29,Stad Ravenhage,Overheid,Overheid,Kortrijk,BE0595.168.313,Sofie Maes,beurs,2020-03-26
+30,Coworking De Werkplaats,Kmo,Vastgoed,Oostende,BE0453.204.100,Kevin Jacobs,beurs,2025-01-06
+31,Delta Logistics N.V.,Grote onderneming,Transport,Oostende,,Jonas Peeters,website,2025-01-03
+32,Dewaele en Co architecten,Architect,Architectuur,Kortrijk,,Bart Wouters,beurs,2019-07-10
+33,Technova Software,Kmo,IT,Mechelen,,Kevin Jacobs,website,2025-02-21
+34,ZH Sint-Elooi,Grote onderneming,Gezondheid,Ieper,,Jonas Peeters,telefoon,2022-02-14
