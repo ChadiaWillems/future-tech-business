@@ -45,9 +45,9 @@ We stellen voor om **Odoo (Custom-abonnement, Odoo Online)** in te voeren voor �
 
 | | Bedrag (excl. btw) |
 | --- | --- |
-| Eenmalig (416 uur × €95, incl. 15% buffer) | €39.520 |
-| Per jaar (licenties €8.976 + Exact-connector €900 + support €1.520) | €11.396 |
-| **Totaal over 3 jaar** | **€73.708** |
+| Eenmalig (416 uur × €85, incl. 15% buffer) | €35.360 |
+| Per jaar (licenties €8.976 + Exact-connector €900 + support €1.360) | €11.236 |
+| **Totaal over 3 jaar** | **€69.068** |
 
 **Waarom Odoo?** Offertes uit een productcatalogus, onderhoudscontracten met verlengingsherinneringen, rollen en rechten, data in de EU, en Nadia kan het zonder code zelf aanpassen. De volledige offerte staat in [`bestaand CRM/Offerte-optie-B-Odoo-Zitwerk.pdf`](bestaand%20CRM/Offerte-optie-B-Odoo-Zitwerk.pdf).
 
