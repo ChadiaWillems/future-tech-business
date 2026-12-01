@@ -1,0 +1,11 @@
+services:
+  mongo:
+    image: mongo:8
+    container_name: zitwerk-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - zitwerk-data:/data/db
+
+volumes:
+  zitwerk-data:
