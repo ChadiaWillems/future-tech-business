@@ -1,0 +1,46 @@
+klant_id,naam,verwachte_omzet,fase,actief,oorspronkelijke_status,datum_offerte,laatste_opvolging,account_manager
+3,Onderhoudscontract verlenging,38000,Offerte,1,offerte,2026-05-08,2026-06-18,Lien Claes
+10,Zit-sta bureaus voor 12 werkplekken,3200,Offerte,0,verloren,2026-01-12,,Bart Wouters
+14,Onderhoudscontract verlenging,3200,Gewonnen,1,gewonnen,2026-08-31,,Ines Willems
+3,Onderhoudscontract verlenging,14500,Offerte,1,offerte,2026-09-28,,Lien Claes
+26,Zit-sta bureaus voor 12 werkplekken,89000,Bezoek,1,bezoek,2026-03-21,,Bart Wouters
+22,Vervanging bureaustoelen,89000,Bezoek,1,bezoek,2026-08-23,,Sofie Maes
+25,Vergaderzaal herinrichting,3200,Lead,1,lead,,,Jonas Peeters
+21,Akoestische panelen open kantoor,89000,Gewonnen,1,gewonnen,2026-03-07,,Jonas Peeters
+21,Vergaderzaal herinrichting,38000,Offerte,1,offerte,2026-02-27,2026-03-18,Jonas Peeters
+9,Akoestische panelen open kantoor,56000,Offerte,1,offerte,2026-11-04,2026-12-08,Kevin Jacobs
+9,Onderhoudscontract verlenging,89000,Offerte,0,verloren,2026-05-05,,Kevin Jacobs
+8,Akoestische panelen open kantoor,3200,Onderhandeling,1,onderhandeling,2026-01-15,,Bart Wouters
+1,Vervanging bureaustoelen,21000,Bezoek,1,bezoek,2026-08-04,,Jonas Peeters
+8,Vergaderzaal herinrichting,56000,Gewonnen,1,gewonnen,2026-07-09,,Bart Wouters
+2,Ergonomische audit en advies,38000,Gewonnen,1,gewonnen,2026-08-04,,Kevin Jacobs
+7,Vervanging bureaustoelen,14500,Lead,1,lead,,,Ines Willems
+16,Vergaderzaal herinrichting,14500,Offerte,0,verloren,2026-06-09,,Jonas Peeters
+15,Onderhoudscontract verlenging,9500,Offerte,1,offerte,2026-06-01,2026-07-10,Bart Wouters
+29,Inrichting nieuwe kantoorverdieping,9500,Offerte,1,offerte,2026-08-02,,Sofie Maes
+30,Zit-sta bureaus voor 12 werkplekken,38000,Offerte,1,offerte,2026-04-20,2026-05-28,Kevin Jacobs
+2,Volledige verhuis en inrichting,56000,Gewonnen,1,gewonnen,2026-04-05,,Kevin Jacobs
+29,Vervanging bureaustoelen,6800,Gewonnen,1,gewonnen,2026-06-10,,Sofie Maes
+30,Zit-sta bureaus voor 12 werkplekken,89000,Bezoek,1,bezoek,2026-04-08,,Kevin Jacobs
+24,Volledige verhuis en inrichting,27500,Onderhandeling,1,onderhandeling,2026-06-09,,Ines Willems
+11,Vervanging bureaustoelen,27500,Offerte,1,offerte,2026-02-25,2026-03-14,Lien Claes
+14,Vergaderzaal herinrichting,38000,Offerte,0,verloren,2026-03-05,,Ines Willems
+12,Volledige verhuis en inrichting,6800,Gewonnen,1,gewonnen,2026-06-08,,Sofie Maes
+2,Ergonomische audit en advies,89000,Gewonnen,1,gewonnen,2026-04-11,,Kevin Jacobs
+30,Onderhoudscontract verlenging,3200,Offerte,1,offerte,2026-06-15,2026-08-11,Kevin Jacobs
+21,Inrichting nieuwe kantoorverdieping,38000,Offerte,1,offerte,2026-11-17,,Jonas Peeters
+2,Vervanging bureaustoelen,27500,Onderhandeling,1,onderhandeling,2026-02-01,2026-03-20,Kevin Jacobs
+12,Ergonomische audit en advies,21000,Offerte,1,offerte,2026-11-12,2026-12-29,Sofie Maes
+10,Vervanging bureaustoelen,3200,Lead,1,lead,,,Bart Wouters
+27,Onderhoudscontract verlenging,38000,Offerte,1,offerte,2026-09-01,,Ines Willems
+26,Zit-sta bureaus voor 12 werkplekken,56000,Offerte,1,offerte,2026-08-09,,Bart Wouters
+6,Zit-sta bureaus voor 12 werkplekken,14500,Lead,1,lead,,,Lien Claes
+11,Ergonomische audit en advies,6800,Offerte,0,verloren,2026-08-24,,Lien Claes
+17,Vergaderzaal herinrichting,38000,Bezoek,1,bezoek,2026-03-23,,Ines Willems
+3,Ergonomische audit en advies,9500,Gewonnen,1,gewonnen,2026-09-04,,Lien Claes
+14,Akoestische panelen open kantoor,6800,Offerte,0,verloren,2026-02-06,,Ines Willems
+7,Onderhoudscontract verlenging,9500,Lead,1,lead,,,Ines Willems
+8,Vergaderzaal herinrichting,89000,Bezoek,1,bezoek,2026-08-24,,Bart Wouters
+28,Akoestische panelen open kantoor,21000,Gewonnen,1,gewonnen,2026-03-04,,Sofie Maes
+9,Akoestische panelen open kantoor,21000,Gewonnen,1,gewonnen,2026-07-10,,Kevin Jacobs
+7,Akoestische panelen open kantoor,14500,Offerte,1,offerte,2026-04-06,2026-04-15,Ines Willems
