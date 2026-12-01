@@ -7,7 +7,7 @@ Zitwerk BV (fictief) wil een CRM en twijfelt tussen **zelf laten bouwen** en **e
 | Teamlid | Verantwoordelijk voor |
 | --- | --- |
 | Chadia Willems | Optie B – bestaand CRM (Odoo) |
-| _[naam teamgenoot]_ | Optie A – maatwerk met AI-gedreven ontwikkeling |
+| Elias Dequidt | Optie A – maatwerk met AI-gedreven ontwikkeling |
 
 ---
 
@@ -30,7 +30,7 @@ future-tech-business/
 
 ## Optie A – Maatwerk met AI-gedreven ontwikkeling
 
-_Wordt aangevuld door [naam teamgenoot]._
+_Wordt aangevuld door Elias Dequidt._
 
 - Aanpak: spec-gedreven ontwikkeling met AI (bv. Spec Kit)
 - Stack: Vue.js (frontend), NestJS (backend), MongoDB (database)
@@ -139,4 +139,4 @@ _Max. 100 woorden per teamlid: sterkste en zwakste punt van ons voorstel, en wat
 
 **Chadia Willems** – _[aanvullen]_
 
-**[naam teamgenoot]** – _[aanvullen]_
+**Elias Dequidt** – _[aanvullen]_
