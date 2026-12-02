@@ -124,12 +124,45 @@ _Wordt samen aangevuld: overzichtstabel optie A en B volgens de criteria van de 
 
 ## AI-verantwoording
 
-| Tool | Waarvoor | Wat we zelf controleerden of aanpasten |
-| --- | --- | --- |
-| Claude (Anthropic) | Optie B: klantcase en CSV's analyseren, pakketten vergelijken, opzet offerte en urenraming, stap-voor-stap begeleiding bij het instellen van Odoo, voorbereiden van de importbestanden, demoscript, knippen van de demovideo | _[aanvullen: welke cijfers en prijzen zelf gecontroleerd, wat aangepast]_ |
-| _[tool optie A]_ | _[aanvullen]_ | _[aanvullen]_ |
+### Tools
 
-Belangrijkste prompts: _[aanvullen]_
+| Tool | Wie | Waarvoor |
+| --- | --- | --- |
+| Claude (Claude Code, desktop-app) | Chadia | Klantcase en CSV's analyseren, CRM-pakketten vergelijken, opzet offerte en urenraming, stap-voor-stap uitleg bij het instellen van Odoo, importbestanden aanpassen, demoscript, demovideo inkorten, README |
+| _[tool optie A]_ | Elias | _[aanvullen]_ |
+
+### Optie B (Chadia)
+
+**Belangrijkste prompts**
+
+- "Kan je me helpen met optie B?", samen met de opdrachttekst en de klantcase
+- "Ik wil niet dat jij alles doet, je moet mij helpen." Daarna liet ik me coachen bij de pakketkeuze in plaats van alles te laten schrijven.
+- "Kijk eens op deze site", voor de officiële prijzen van Zoho CRM
+- "Help me met de demo", en daarna per stap screenshots uit Odoo met de vraag wat ik moest doen
+- "Kan je dit bekijken en bijknippen waar nodig?", voor de demovideo
+- "Kijk naar de offerte van optie A en maak die van optie B ook zo."
+
+**Wat ik zelf deed of aanpaste**
+
+- De pakketkeuze zelf onderbouwd: Salesforce, Twenty en HubSpot geschrapt; Pipedrive en Zoho CRM als afgevallen alternatieven
+- Het uurtarief van €95 naar €85 gebracht, zodat optie A en B vergelijkbaar zijn
+- Odoo zelf ingesteld (fases, import, automatische herinnering, gebruiker Bart) en importfouten opgelost
+- De demo twee keer opgenomen na feedback; het demoscript uit de offerte gehaald
+
+**Welke cijfers ik zelf controleerde**
+
+- Prijzen van Zoho CRM op de officiële prijspagina (€14, €23, €40 en €52 per gebruiker per maand)
+- De offertetotalen in Odoo, bv. de offerte uit de catalogus: €16.816 excl. btw
+- De cijfers van optie A nagerekend: 612 × €85 = €52.020, over 3 jaar €77.520
+- _[aanvullen: prijzen Odoo en Pipedrive op de officiële sites, urenraming nagekeken, …]_
+
+**Wat niet gecontroleerd is**
+
+- De prijs van de connector met Exact Online (€75 per maand) is een schatting.
+
+### Optie A (Elias)
+
+_[aanvullen: prompts, wat aangepast, welke cijfers zelf gecontroleerd]_
 
 ---
 
@@ -137,6 +170,6 @@ Belangrijkste prompts: _[aanvullen]_
 
 _Max. 100 woorden per teamlid: sterkste en zwakste punt van ons voorstel, en wat we de klant eerlijk zouden afraden._
 
-**Chadia Willems** – _[aanvullen]_
+**Chadia Willems** – **Sterkste punt:** onze offertes zijn concreet en vergelijkbaar: hetzelfde uurtarief, dezelfde opbouw en echte data van Zitwerk in beide demo's. In de CSV's vonden we zelf de duplicaten en ontbrekende toestemmingen. **Zwakste punt:** de jaarkost van Odoo ligt met €11.236 vlak onder het budget van €12.000. Een prijsstijging van Odoo duwt Zitwerk er snel over. Ook zijn sommige prijzen schattingen, zoals de connector met Exact Online. **Eerlijk afraden:** de boekhouding nu al van Exact naar Odoo verhuizen. Dat lijkt handig, maar het maakt het project groter en riskanter dan nodig binnen 5 maanden.
 
 **Elias Dequidt** – _[aanvullen]_
