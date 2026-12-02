@@ -23,7 +23,7 @@ future-tech-business/
 │       ├── zitwerk-bedrijven-odoo.csv
 │       ├── zitwerk-contactpersonen-odoo.csv
 │       └── zitwerk-offertes-odoo.csv
-└── maatwerk/                             ← optie A (wordt aangevuld)
+└── optie-a/                              ← optie A (maatwerk: backend, frontend, data, specs)
 ```
 
 ---
